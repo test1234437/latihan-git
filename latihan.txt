@@ -1,1 +1,2 @@
 Latihan commit di Termux
+Baris kedua dari latihan
